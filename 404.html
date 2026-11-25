@@ -22,14 +22,14 @@
     <meta name="twitter:title" content="HEARTBEAT Challenge 2027 | Human-Centered Audio Agents">
     <meta name="twitter:description" content="A challenge for timely, context-appropriate behavior in conversational audio and continuous audio-visual or audio-only streams.">
     <meta name="twitter:image" content="https://heartbeat-challenge.github.io/og.png">
-    <link rel="stylesheet" href="styles.css?v=d2b49ff3ea4c">
+    <link rel="stylesheet" href="styles.css?v=9f43d3bfc98b">
   </head>
   <body>
     <div class="site-shell">
       <header class="site-header">
         <a class="wordmark" href="#top" aria-label="HEARTBEAT Challenge 2027 home">HEARTBEAT <span>/ 2027</span></a>
         <nav aria-label="Primary navigation">
-          <a href="#tracks">Tracks</a><a href="#data">Data</a><a href="#evaluation">Evaluation</a><a href="#schedule">Schedule</a>
+          <a href="#tracks">Tracks</a><a href="#data">Data</a><a href="#evaluation">Evaluation</a><a href="#schedule">Schedule</a><a href="#participation">Guidelines</a>
         </nav>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSeq71Oni7f8qC5xNKklaiRbovr6B1ZjVRHOJLXYPUYYPjAZ2w/viewform?usp=header" class="header-cta" target="_blank" rel="noopener noreferrer">Register now <span aria-hidden="true">↗</span></a>
       </header>
@@ -41,7 +41,7 @@
             <p class="hero-lede"><strong>HEARTBEAT Challenge 2027</strong> brings together real-time speech, audio-language, multimodal, and embodied AI research around a central question: <strong>whether, when, and how an agent should respond.</strong></p>
 
             <p class="hero-lede">A hesitation should not trigger an early reply. A correction may require the assistant to stop speaking. An event in the incoming audio or video may call for a timely alert. HEARTBEAT tests these decisions as input arrives, measuring what agents do and when they do it.</p>
-            <div class="hero-actions"><a href="https://docs.google.com/forms/d/e/1FAIpQLSeq71Oni7f8qC5xNKklaiRbovr6B1ZjVRHOJLXYPUYYPjAZ2w/viewform?usp=header" class="button button-primary" target="_blank" rel="noopener noreferrer">Register now <span aria-hidden="true">↗</span></a><a class="button button-ghost" href="#data">Get the data <span aria-hidden="true">↓</span></a></div>
+            <div class="hero-actions"><a class="button button-primary" href="https://github.com/heartbeat-challenge/HEARTBEAT_challenge_baseline/" target="_blank" rel="noopener noreferrer">Get started with the baseline</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSeq71Oni7f8qC5xNKklaiRbovr6B1ZjVRHOJLXYPUYYPjAZ2w/viewform?usp=header" class="button button-ghost" target="_blank" rel="noopener noreferrer">Register now <span aria-hidden="true">↗</span></a><a class="button button-ghost" href="#data">Get the data <span aria-hidden="true">↓</span></a></div>
           </div>
           <div class="monitor-card challenge-visual" aria-label="Continuous input, context understanding, and response decisions">
             <div class="monitor-head"><span>LIVE STREAM CONTEXT</span><span>AUDIO · VIDEO</span></div>
@@ -69,7 +69,8 @@
         </section>
 
         <section class="content-section" id="data" aria-labelledby="data-title">
-          <div class="section-heading"><p class="section-kicker">02 / DATA &amp; CODE</p><h2 id="data-title">Training and development data</h2><p>The released dataset contains <strong>132,571 samples</strong>—127,371 for training and 5,200 for development—covering approximately <strong>3,103 hours</strong> of conversational audio and continuous audio-visual or audio-only streams. The total packed size is approximately <strong>599.83 GB</strong>.</p></div>
+          <div class="section-heading"><p class="section-kicker">02 / DATA &amp; CODE</p><h2 id="data-title">Baseline, data &amp; code</h2><p>The released dataset contains <strong>132,571 samples</strong>—127,371 for training and 5,200 for development—covering approximately <strong>3,103 hours</strong> of conversational audio and continuous audio-visual or audio-only streams. The total packed size is approximately <strong>599.83 GB</strong>.</p></div>
+          <div class="baseline-callout"><div><p class="card-label">OFFICIAL BASELINE</p><h3>Start here: train and evaluate</h3><p>Venus Audio and Venus Omni baselines, with training and Dev evaluation guides for both tracks.</p></div><a class="button button-primary" href="https://github.com/heartbeat-challenge/HEARTBEAT_challenge_baseline/" target="_blank" rel="noopener noreferrer">Open baseline repository</a></div>
           <div class="resource-links"><a href="https://huggingface.co/inclusionAI/Realtime-Venus/tree/main/data/HEARTBEAT_Challenge" class="button button-primary" target="_blank" rel="noopener noreferrer">Download on Hugging Face <span aria-hidden="true">↗</span></a><a href="https://github.com/heartbeat-challenge/HEARTBEAT_challenge_baseline/" class="button button-ghost" target="_blank" rel="noopener noreferrer">Baseline repository <span aria-hidden="true">↗</span></a></div>
           <div class="table-wrap" role="region" aria-label="Dataset statistics" tabindex="0">
             <table class="dataset-table"><caption>Dataset summary by track and setting</caption><thead><tr><th scope="col">Track / setting</th><th scope="col" class="numeric">Train</th><th scope="col" class="numeric">Dev</th><th scope="col" class="numeric">Total</th></tr></thead><tbody><tr><th scope="row">I · Offline</th><td>18,000</td><td>1,000</td><td>19,000</td></tr>
@@ -77,7 +78,7 @@
 <tr><th scope="row">II · Audio-Visual</th><td>30,000</td><td>1,000</td><td>31,000</td></tr>
 <tr><th scope="row">II · Audio-Only</th><td>29,371</td><td>1,200</td><td>30,571</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td>127,371</td><td>5,200</td><td>132,571</td></tr></tfoot></table>
           </div>
-          <div class="data-notes"><p>Download and export tools are available in the baseline repository; training and evaluation scripts will follow.</p></div>
+          <div class="data-notes"><p>See the baseline repository for setup, data download, training, and Dev evaluation instructions.</p></div>
         </section>
 
         <section class="content-section" id="evaluation" aria-labelledby="evaluation-title">
@@ -111,10 +112,10 @@
         <section class="content-section" id="participation" aria-labelledby="participation-title">
           <div class="section-heading"><p class="section-kicker">05 / PARTICIPATION</p><h2 id="participation-title">Participation Guidelines</h2></div>
           <div class="participation-grid">
-            <article><h3>1. Tasks and Submissions</h3><p>One final system per task; two leaderboard submissions per team per day across all tasks and leaderboards. Track I Offline uses four-option questions, split equally between action selection and dialogue content in Dev and hidden test sets. Submission JSON and evaluation scripts will follow.</p></article>
-            <article><h3>2. Data and Models</h3><p>Use publicly available, openly licensed external data and openly released pretrained models under their licenses, including research-only or non-commercial models. Closed-source LLMs are prohibited. <strong>The text language model component must have no more than 30B parameters.</strong> Qwen3-Omni-30B-A3B-Instruct is allowed for Track I Offline. No data/model declarations are required; training may continue until the final submission deadline.</p></article>
-            <article><h3>3. Model Configuration</h3><p><strong>End-to-end models only; no cascaded pipelines (e.g., ASR → text LLM).</strong> A shared base model with task-specific adapters or heads is allowed. Ensembles of independently trained models or adapters within a task are prohibited.</p></article>
-            <article><h3>4. Evaluation Integrity</h3><p>Dev data may be used for validation, checkpoint selection, and hyperparameter tuning, but not training. No manual annotation, modification, clustering, or unsupervised learning on Dev or hidden test data. Non-public test labels/metadata and evaluation-set leakage are prohibited.</p></article>
+            <article><h3>1. Tasks and Submissions</h3><p>Track I Offline uses four-option questions: 50% action selection and 50% dialogue content in both Dev and hidden test sets. Each team may submit one final system per task and make up to two leaderboard submissions per day in total across all tasks and leaderboards. Training may continue until the final submission deadline. See the baseline repository for submission and evaluation instructions.</p></article>
+            <article><h3>2. Data and Models</h3><p><strong>Data:</strong> External data must be publicly available under open licenses.</p><p><strong>Models:</strong> Pretrained models must be openly released and used under their licenses, including research-only or non-commercial licenses. Closed-source LLMs are prohibited. <strong>The text language model component must have no more than 30B parameters</strong>, excluding other multimodal components. Examples meeting this limit include <a href="https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct" target="_blank" rel="noopener noreferrer">Qwen3-Omni-30B-A3B-Instruct</a>, <a href="https://huggingface.co/inclusionAI/Realtime-Venus/tree/main/Realtime-Venus-Audio" target="_blank" rel="noopener noreferrer">Venus Audio-9B</a>, <a href="https://huggingface.co/inclusionAI/Realtime-Venus/tree/main/Realtime-Venus-Omni" target="_blank" rel="noopener noreferrer">Venus Omni-9B</a>, and <a href="https://huggingface.co/openbmb/MiniCPM-o-4_5" target="_blank" rel="noopener noreferrer">MiniCPM-o</a>.</p><p>No data or model declarations are required.</p></article>
+            <article><h3>3. Model Configuration</h3><p><strong>End-to-end models only; no cascaded pipelines or agent-based systems.</strong> A shared backbone across tasks with task-specific adapters or heads is allowed. Within-task ensembles of independently trained models or adapters are prohibited.</p></article>
+            <article><h3>4. Evaluation Integrity</h3><p>Dev data may be used for validation, checkpoint selection, and hyperparameter tuning, but not training. No manual annotation, modification, clustering, or unsupervised learning on Dev or hidden test data. Accessing non-public test labels or metadata, or leaking evaluation data, is prohibited.</p></article>
             <article><h3>5. Evaluation Environment</h3><p>The platform has <strong>8 × A100 80GB GPUs in total</strong>. Per-system resource limits and runtime, storage, model-loading, and network requirements will follow in the container instructions.</p></article>
             <article><h3>6. Eligibility</h3><p>Organizers and their PhD students are ineligible. Disclose other institutional conflicts.</p></article>
           </div>
@@ -127,7 +128,7 @@
 
         <section class="final-cta" aria-labelledby="final-title">
           <div><h2 id="final-title">Join HEARTBEAT Challenge 2027</h2><p>Teams from academia, industry, and independent research are welcome.</p></div>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeq71Oni7f8qC5xNKklaiRbovr6B1ZjVRHOJLXYPUYYPjAZ2w/viewform?usp=header" class="button button-primary" target="_blank" rel="noopener noreferrer">Register now <span aria-hidden="true">↗</span></a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeq71Oni7f8qC5xNKklaiRbovr6B1ZjVRHOJLXYPUYYPjAZ2w/viewform?usp=header" class="button button-ghost" target="_blank" rel="noopener noreferrer">Register now <span aria-hidden="true">↗</span></a>
         </section>
       </main>
       <footer><div class="footer-brand"><strong>HEARTBEAT</strong><span>Challenge 2027</span></div><p>Human-Centered Embodied Agents’ Reciprocal Timely Behavior, Engagement-Aware Audio Turn-Taking</p><div class="footer-meta"><a href="https://2027.ieeeicassp.org/sp-grand-challenges/" target="_blank" rel="noopener noreferrer">ICASSP 2027 · GC-15 <span aria-hidden="true">↗</span></a><a href="mailto:sunrenhe.srh@antgroup.com">Contact the organizers ↗</a></div></footer>
